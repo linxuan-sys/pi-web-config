@@ -1,0 +1,103 @@
+[data-theme="catppuccin-mocha"] {
+    /* ── Catppuccin Mocha ── */
+    --body-bg: #1e1e2e;
+    --surface: #181825;
+    --surface-2: #313244;
+    --text: #cdd6f4;
+    --text-soft: #bac2de;
+    --muted: #7f849c;
+    --dim: #45475a;
+    --dim-2: #11111b;
+    --accent: #cba6f7;
+    --border-accent: #cba6f7;
+    --danger: #f38ba8;
+
+    --pi-menu-bg: var(--surface);
+    --pi-menu-border: var(--dim);
+    --pi-menu-item-color: var(--text-soft);
+    --pi-menu-item-hover-color: var(--text);
+    --pi-menu-muted-color: var(--muted);
+    --pi-menu-accent-color: var(--accent);
+    --pi-menu-hover-bg: var(--surface-2);
+
+    --container-bg: var(--surface);
+    --info-bg: #313244;
+    --hover: color-mix(in srgb, var(--selectedBg) 50%, transparent);
+
+    --cyan: #89dceb;
+    --blue: #89b4fa;
+    --green: #a6e3a1;
+    --red: #f38ba8;
+    --yellow: #f9e2af;
+    --gray: #cdd6f4;
+    --dimGray: #7f849c;
+    --darkGray: #45475a;
+    --accent-color: #cba6f7;
+    --selectedBg: #45475a;
+    --userMessageBg: #313244;
+    --toolPendingBg: #313244;
+    --toolSuccessBg: #313244;
+    --toolErrorBg: #45475a;
+    --customMessageBg: #313244;
+    --customMessageLabel: #b4befe;
+    --thinkingText: #cdd6f4;
+    --mdHeading: #cba6f7;
+    --mdLink: #89b4fa;
+    --mdLinkUrl: #7f849c;
+    --mdCode: #89dceb;
+    --mdCodeBlock: #a6e3a1;
+    --mdCodeBlockBorder: #585b70;
+    --code-bg: #181825;
+    --mdQuote: #cdd6f4;
+    --mdQuoteBorder: #585b70;
+    --mdHr: #45475a;
+    --mdListBullet: #cba6f7;
+    --toolDiffAdded: #a6e3a1;
+    --toolDiffRemoved: #f38ba8;
+    --toolDiffContext: #7f849c;
+    --syntaxComment: #9399b2;
+    --syntaxKeyword: #cba6f7;
+    --syntaxFunction: #89b4fa;
+    --syntaxVariable: #cdd6f4;
+    --syntaxString: #a6e3a1;
+    --syntaxNumber: #fab387;
+    --syntaxType: #f9e2af;
+    --syntaxOperator: #94e2d5;
+    --syntaxPunctuation: #9399b2;
+    --thinkingOff: #6c7086;
+    --thinkingMinimal: #45475a;
+    --thinkingLow: #89dceb;
+    --thinkingMedium: #cba6f7;
+    --thinkingHigh: #f5c2e7;
+    --thinkingXhigh: #f38ba8;
+    --bashMode: #a6e3a1;
+    --success: #a6e3a1;
+    --error: #f38ba8;
+    --warning: #f9e2af;
+    --border: #585b70;
+    --borderAccent: #cba6f7;
+    --borderMuted: #45475a;
+    --toolOutput: #cdd6f4;
+    --bg: var(--body-bg);
+    --selected-bg: #45475a;
+    --userMessageText: #cdd6f4;
+    --customMessageText: #cdd6f4;
+}
+
+/* Widen the reading column (default 760px) */
+html[data-theme="catppuccin-mocha"] #content > * {
+    max-width: 1400px;
+}
+html[data-theme="catppuccin-mocha"] .pi-chat-shell,
+html[data-theme="catppuccin-mocha"] .pi-chat-start-error,
+html[data-theme="catppuccin-mocha"] .pi-ext-status,
+html[data-theme="catppuccin-mocha"] .pi-queue-panel {
+    max-width: 1400px;
+}
+
+/* Shorter composer textarea (default min-height 92px) */
+html[data-theme="catppuccin-mocha"] #pi-chat-message {
+    min-height: 40px;
+    height: 40px;
+    font-size: var(--font-content-size, 14px);
+}
